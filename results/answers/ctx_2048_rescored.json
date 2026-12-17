@@ -1,0 +1,15 @@
+{
+  "tag": "ctx_2048",
+  "accuracy_old": 0.433,
+  "accuracy_rescored": 0.433,
+  "by_type_rescored": {
+    "exact": 0.625,
+    "semantic": 0.375,
+    "temporal": 0.5,
+    "relationship": 0.556,
+    "multihop": 0.2,
+    "contradiction": 0.2,
+    "unanswerable": 0.714
+  },
+  "changed": []
+}

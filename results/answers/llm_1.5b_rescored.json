@@ -1,0 +1,15 @@
+{
+  "tag": "llm_1.5b",
+  "accuracy_old": 0.4,
+  "accuracy_rescored": 0.4,
+  "by_type_rescored": {
+    "exact": 0.625,
+    "semantic": 0.5,
+    "temporal": 0.125,
+    "relationship": 0.556,
+    "multihop": 0.4,
+    "contradiction": 0.2,
+    "unanswerable": 0.429
+  },
+  "changed": []
+}

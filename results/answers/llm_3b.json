@@ -1,0 +1,38 @@
+{
+  "tag": "llm_3b",
+  "generator": "qwen2.5:3b",
+  "n": 60,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": true,
+    "ctx": 4096
+  },
+  "accuracy": 0.333,
+  "accuracy_answerable": 0.34,
+  "abstention": {
+    "precision": 0.182,
+    "recall": 0.286,
+    "false_abstentions": 9
+  },
+  "citation_precision": 0.799,
+  "conflict_kind_found": "3/3",
+  "mean_support_rate": 0.764,
+  "by_type": {
+    "exact": 0.125,
+    "semantic": 0.125,
+    "temporal": 0.5,
+    "relationship": 0.556,
+    "multihop": 0.2,
+    "contradiction": 0.5,
+    "unanswerable": 0.286
+  },
+  "mean_latency_s": {
+    "retrieval_s": 13.16,
+    "conflicts_s": 0.44,
+    "generation_s": 12.9,
+    "verification_s": 0.06,
+    "total_s": 26.55
+  },
+  "wall_minutes": 26.5
+}

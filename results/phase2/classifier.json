@@ -1,0 +1,247 @@
+{
+  "train_docs": 465,
+  "test_docs": 243,
+  "classes": 25,
+  "test_types_unseen_in_training": [],
+  "train_label_counts": {
+    "NDA": 100,
+    "Maintenance": 28,
+    "Strategic Alliance": 27,
+    "License": 27,
+    "Distributor": 26,
+    "Sponsorship": 26,
+    "Service": 23,
+    "Development": 22,
+    "Collaboration": 20,
+    "Co Branding": 18,
+    "Joint Venture": 16,
+    "Hosting": 14,
+    "Supply": 13,
+    "Outsourcing": 13,
+    "IP": 11,
+    "Marketing": 11,
+    "Manufacturing": 11,
+    "Agency": 11,
+    "Franchise": 10,
+    "Transportation": 8,
+    "Promotion": 8,
+    "Consulting": 8,
+    "Reseller": 8,
+    "Affiliate": 5,
+    "Non Compete Non Solicit": 1
+  },
+  "tfidf_lr": {
+    "accuracy": 0.8025,
+    "macro_f1": 0.5878
+  },
+  "keyword_rule": {
+    "accuracy": 0.8272,
+    "macro_f1": 0.7298
+  },
+  "majority": {
+    "accuracy": 0.5062,
+    "macro_f1": 0.0269
+  },
+  "errors": [
+    {
+      "doc_id": "cuad-000",
+      "gold": "Affiliate",
+      "pred": "Strategic Alliance"
+    },
+    {
+      "doc_id": "cuad-001",
+      "gold": "Affiliate",
+      "pred": "Sponsorship"
+    },
+    {
+      "doc_id": "cuad-002",
+      "gold": "Agency",
+      "pred": "Sponsorship"
+    },
+    {
+      "doc_id": "cuad-008",
+      "gold": "Franchise",
+      "pred": "Maintenance"
+    },
+    {
+      "doc_id": "cuad-010",
+      "gold": "IP",
+      "pred": "Development"
+    },
+    {
+      "doc_id": "cuad-014",
+      "gold": "Maintenance",
+      "pred": "NDA"
+    },
+    {
+      "doc_id": "cuad-015",
+      "gold": "Manufacturing",
+      "pred": "Supply"
+    },
+    {
+      "doc_id": "cuad-017",
+      "gold": "Non Compete Non Solicit",
+      "pred": "Maintenance"
+    },
+    {
+      "doc_id": "cuad-018",
+      "gold": "Outsourcing",
+      "pred": "Maintenance"
+    },
+    {
+      "doc_id": "cuad-020",
+      "gold": "Reseller",
+      "pred": "Distributor"
+    },
+    {
+      "doc_id": "cuad-021",
+      "gold": "Service",
+      "pred": "License"
+    },
+    {
+      "doc_id": "cuad-025",
+      "gold": "Transportation",
+      "pred": "Maintenance"
+    },
+    {
+      "doc_id": "cuad-026",
+      "gold": "Affiliate",
+      "pred": "Sponsorship"
+    },
+    {
+      "doc_id": "cuad-027",
+      "gold": "Agency",
+      "pred": "Marketing"
+    },
+    {
+      "doc_id": "cuad-029",
+      "gold": "Collaboration",
+      "pred": "Development"
+    },
+    {
+      "doc_id": "cuad-031",
+      "gold": "Development",
+      "pred": "Distributor"
+    },
+    {
+      "doc_id": "cuad-035",
+      "gold": "IP",
+      "pred": "Development"
+    },
+    {
+      "doc_id": "cuad-040",
+      "gold": "Manufacturing",
+      "pred": "Supply"
+    },
+    {
+      "doc_id": "cuad-041",
+      "gold": "Marketing",
+      "pred": "Distributor"
+    },
+    {
+      "doc_id": "cuad-042",
+      "gold": "Non Compete Non Solicit",
+      "pred": "Strategic Alliance"
+    },
+    {
+      "doc_id": "cuad-043",
+      "gold": "Outsourcing",
+      "pred": "Supply"
+    },
+    {
+      "doc_id": "cuad-044",
+      "gold": "Promotion",
+      "pred": "Development"
+    },
+    {
+      "doc_id": "cuad-046",
+      "gold": "Service",
+      "pred": "Strategic Alliance"
+    },
+    {
+      "doc_id": "cuad-048",
+      "gold": "Strategic Alliance",
+      "pred": "Development"
+    },
+    {
+      "doc_id": "cuad-051",
+      "gold": "Affiliate",
+      "pred": "License"
+    },
+    {
+      "doc_id": "cuad-053",
+      "gold": "Collaboration",
+      "pred": "Development"
+    },
+    {
+      "doc_id": "cuad-059",
+      "gold": "IP",
+      "pred": "License"
+    },
+    {
+      "doc_id": "cuad-060",
+      "gold": "Joint Venture",
+      "pred": "Strategic Alliance"
+    },
+    {
+      "doc_id": "cuad-061",
+      "gold": "Joint Venture",
+      "pred": "Development"
+    },
+    {
+      "doc_id": "cuad-063",
+      "gold": "Maintenance",
+      "pred": "NDA"
+    },
+    {
+      "doc_id": "cuad-064",
+      "gold": "Manufacturing",
+      "pred": "Supply"
+    },
+    {
+      "doc_id": "cuad-065",
+      "gold": "Marketing",
+      "pred": "Service"
+    },
+    {
+      "doc_id": "cuad-066",
+      "gold": "Outsourcing",
+      "pred": "Strategic Alliance"
+    },
+    {
+      "doc_id": "cuad-067",
+      "gold": "Promotion",
+      "pred": "Distributor"
+    },
+    {
+      "doc_id": "cuad-074",
+      "gold": "Affiliate",
+      "pred": "Hosting"
+    },
+    {
+      "doc_id": "cuad-077",
+      "gold": "Development",
+      "pred": "License"
+    },
+    {
+      "doc_id": "cuad-086",
+      "gold": "Marketing",
+      "pred": "Distributor"
+    },
+    {
+      "doc_id": "cuad-087",
+      "gold": "Outsourcing",
+      "pred": "Maintenance"
+    },
+    {
+      "doc_id": "cuad-088",
+      "gold": "Promotion",
+      "pred": "Sponsorship"
+    },
+    {
+      "doc_id": "cuad-099",
+      "gold": "Hosting",
+      "pred": "Maintenance"
+    }
+  ]
+}

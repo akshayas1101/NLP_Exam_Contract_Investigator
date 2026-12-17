@@ -1,0 +1,37 @@
+{
+  "tag": "dev_7b",
+  "generator": "qwen2.5:7b",
+  "n": 38,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": true
+  },
+  "accuracy": 0.237,
+  "accuracy_answerable": 0.147,
+  "abstention": {
+    "precision": 0.154,
+    "recall": 1.0,
+    "false_abstentions": 22
+  },
+  "citation_precision": 0.857,
+  "conflict_kind_found": null,
+  "mean_support_rate": 0.397,
+  "by_type": {
+    "exact": 0.0,
+    "semantic": 0.167,
+    "temporal": 0.167,
+    "relationship": 0.75,
+    "multihop": 0.0,
+    "contradiction": 0.0,
+    "unanswerable": 1.0
+  },
+  "mean_latency_s": {
+    "retrieval_s": 0.38,
+    "conflicts_s": 0.32,
+    "generation_s": 3.42,
+    "verification_s": 0.02,
+    "total_s": 4.13
+  },
+  "wall_minutes": 2.6
+}

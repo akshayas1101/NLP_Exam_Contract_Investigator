@@ -1,0 +1,58 @@
+[10:27:25] == retrieval experiment emb_minilm
+[10:27:25]   $ python retrieval/build_index.py --model sentence-transformers/all-MiniLM-L6-v2
+[10:28:05]   $ python eval/eval_retrieval.py --tag emb_minilm --model sentence-transformers/all-MiniLM-L6-v2 --modes dense,auto+rerank
+[10:28:59] == retrieval experiment emb_bge_base
+[10:28:59]   $ python retrieval/build_index.py --model BAAI/bge-base-en-v1.5
+[10:31:16]   $ python eval/eval_retrieval.py --tag emb_bge_base --model BAAI/bge-base-en-v1.5 --modes dense,auto+rerank
+[10:32:16] == retrieval experiment index_hnsw
+[10:32:16]   $ python eval/eval_retrieval.py --tag index_hnsw --index-type hnsw --modes dense,auto+rerank
+[10:33:16] == retrieval experiment index_flat
+[10:33:16]   $ python eval/eval_retrieval.py --tag index_flat --index-type flat --modes dense,auto+rerank
+[10:34:15] == retrieval experiment chunk_256
+[10:34:15]   $ python docproc/build_corpus.py --db data/processed/chunks_256.sqlite --chunk-size 256 --skip-nlp
+[10:34:52]   $ python retrieval/build_index.py --db data/processed/chunks_256.sqlite --index-dir data/processed/index_256
+[10:36:20]   $ python eval/eval_retrieval.py --tag chunk_256 --db data/processed/chunks_256.sqlite --index-dir data/processed/index_256 --modes bm25,dense,hybrid
+[10:37:04] == retrieval experiment chunk_1024
+[10:37:04]   $ python docproc/build_corpus.py --db data/processed/chunks_1024.sqlite --chunk-size 1024 --skip-nlp
+[10:37:39]   $ python retrieval/build_index.py --db data/processed/chunks_1024.sqlite --index-dir data/processed/index_1024
+[10:38:37]   $ python eval/eval_retrieval.py --tag chunk_1024 --db data/processed/chunks_1024.sqlite --index-dir data/processed/index_1024 --modes bm25,dense,hybrid
+[10:39:20] == retrieval experiment chunk_512_fixed
+[10:39:20]   $ python docproc/build_corpus.py --db data/processed/chunks_512_fixed.sqlite --chunk-size 512 --skip-nlp --no-clauses
+[10:39:55]   $ python retrieval/build_index.py --db data/processed/chunks_512_fixed.sqlite --index-dir data/processed/index_512_fixed
+[10:41:06]   $ python eval/eval_retrieval.py --tag chunk_512_fixed --db data/processed/chunks_512_fixed.sqlite --index-dir data/processed/index_512_fixed --modes bm25,dense,hybrid
+[10:41:49] == retrieval experiment chunk_512
+[10:41:49]   $ python docproc/build_corpus.py --db data/processed/chunks_512.sqlite --chunk-size 512 --skip-nlp
+[10:42:25]   $ python retrieval/build_index.py --db data/processed/chunks_512.sqlite --index-dir data/processed/index_512
+[10:43:38]   $ python eval/eval_retrieval.py --tag chunk_512 --db data/processed/chunks_512.sqlite --index-dir data/processed/index_512 --modes bm25,dense,hybrid
+[10:44:22] == answer experiment llm_1.5b
+[10:44:22]   $ python eval/eval_answers.py --tag llm_1.5b --llm qwen2.5:1.5b
+[11:09:42]   $ python eval/rescore.py llm_1.5b
+[11:09:45] == answer experiment llm_3b
+[11:09:45]   $ python eval/eval_answers.py --tag llm_3b --llm qwen2.5:3b
+[11:36:58]   $ python eval/rescore.py llm_3b
+[11:37:00] == answer experiment ctx_2048
+[11:37:00]   $ python eval/eval_answers.py --tag ctx_2048 --llm qwen2.5:7b --ctx 2048
+[12:07:23]   $ python eval/rescore.py ctx_2048
+[12:07:25] == answer experiment abl_no_verify
+[12:07:25]   $ python eval/eval_answers.py --tag abl_no_verify --llm qwen2.5:7b --no-verify
+[12:39:20]   $ python eval/rescore.py abl_no_verify
+[12:39:22] == answer experiment abl_no_multistep
+[12:39:22]   $ python eval/eval_answers.py --tag abl_no_multistep --llm qwen2.5:7b --no-multistep
+[12:44:28]   $ python eval/rescore.py abl_no_multistep
+[12:44:28] == answer experiment abl_no_conflicts
+[12:44:28]   $ python eval/eval_answers.py --tag abl_no_conflicts --llm qwen2.5:7b --no-conflicts
+[13:13:20]   $ python eval/rescore.py abl_no_conflicts
+[10:01:37] skip emb_minilm (done)
+[10:01:37] skip emb_bge_base (done)
+[10:01:37] skip index_hnsw (done)
+[10:01:37] skip index_flat (done)
+[10:01:37] skip chunk_256 (done)
+[10:01:37] skip chunk_1024 (done)
+[10:01:37] skip chunk_512_fixed (done)
+[10:01:37] skip chunk_512 (done)
+[10:01:37] skip llm_1.5b (done)
+[10:01:37] skip llm_3b (done)
+[10:01:37] skip ctx_2048 (done)
+[10:01:37] skip abl_no_verify (done)
+[10:01:37] skip abl_no_multistep (done)
+[10:01:37] skip abl_no_conflicts (done)

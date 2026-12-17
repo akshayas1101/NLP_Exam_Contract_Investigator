@@ -1,0 +1,38 @@
+{
+  "tag": "llm_1.5b",
+  "generator": "qwen2.5:1.5b",
+  "n": 60,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": true,
+    "ctx": 4096
+  },
+  "accuracy": 0.4,
+  "accuracy_answerable": 0.396,
+  "abstention": {
+    "precision": 0.2,
+    "recall": 0.429,
+    "false_abstentions": 12
+  },
+  "citation_precision": 0.664,
+  "conflict_kind_found": "3/3",
+  "mean_support_rate": 0.686,
+  "by_type": {
+    "exact": 0.625,
+    "semantic": 0.5,
+    "temporal": 0.125,
+    "relationship": 0.556,
+    "multihop": 0.4,
+    "contradiction": 0.2,
+    "unanswerable": 0.429
+  },
+  "mean_latency_s": {
+    "retrieval_s": 12.15,
+    "conflicts_s": 0.43,
+    "generation_s": 12.09,
+    "verification_s": 0.11,
+    "total_s": 24.78
+  },
+  "wall_minutes": 24.8
+}

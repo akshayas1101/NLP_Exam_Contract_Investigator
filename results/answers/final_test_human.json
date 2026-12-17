@@ -1,0 +1,223 @@
+{
+  "tag": "final_test",
+  "n": 60,
+  "human_accuracy": 0.492,
+  "human_accuracy_strict": 0.433,
+  "auto_accuracy": 0.4,
+  "auto_vs_human_agreement": 0.85,
+  "by_type": {
+    "exact": 0.625,
+    "semantic": 0.375,
+    "temporal": 0.688,
+    "relationship": 0.556,
+    "multihop": 0.3,
+    "contradiction": 0.2,
+    "unanswerable": 0.857
+  },
+  "failures": [
+    {
+      "id": "q001",
+      "type": "exact",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question ('covenant not to sue' = 'shall not dispute or attack the validity of the marks')"
+    },
+    {
+      "id": "q003",
+      "type": "exact",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (governing law: Federal Republic of Germany clause not among the sources)"
+    },
+    {
+      "id": "q005",
+      "type": "exact",
+      "score": "0",
+      "note": "FALSE ABSTENTION: the model's answer was correct but the verifier withheld it (word overlap / NLI too low) - the model's raw answer quoted section 9.3 Right of First Refusal correctly"
+    },
+    {
+      "id": "q010",
+      "type": "semantic",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (termination for convenience: 'EKR may terminate ... for convenience')"
+    },
+    {
+      "id": "q011",
+      "type": "semantic",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (insurance: 'Owner covenants that it will maintain ... pollution insurance')"
+    },
+    {
+      "id": "q012",
+      "type": "semantic",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (section 15.B 'canceled at any time without cause ... ninety (90) days'); UNSUPPORTED REASONING: model concluded 'No' from a force-majeure clause and the verifier accepted it on word overlap"
+    },
+    {
+      "id": "q014",
+      "type": "semantic",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (revenue share: '50% of all Net Revenue')"
+    },
+    {
+      "id": "q016",
+      "type": "semantic",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (change of control: assignment without consent on merger or sale of the business)"
+    },
+    {
+      "id": "q018",
+      "type": "temporal",
+      "score": "0.5",
+      "note": "NO DATE CALCULATION: start date and 10-year term correct, end date (2029-03-27) not computed"
+    },
+    {
+      "id": "q023",
+      "type": "temporal",
+      "score": "0",
+      "note": "FALSE ABSTENTION: the model started with NOT FOUND because there is no calendar date, although its own text gave the correct answer ('remains effective until terminated')"
+    },
+    {
+      "id": "q024",
+      "type": "temporal",
+      "score": "0",
+      "note": "NO DATE CALCULATION: the model gave the start date (2019-07-31) and the verifier withheld it; end = start + 1-year initial term"
+    },
+    {
+      "id": "q027",
+      "type": "relationship",
+      "score": "0",
+      "note": "WRONG CONTRACT: 'filed by X' names the filing company, not a party, so the entity match found other contracts - abstained"
+    },
+    {
+      "id": "q028",
+      "type": "relationship",
+      "score": "0",
+      "note": "WRONG CONTRACT: 'filed by X' names the filing company, not a party, so the entity match found other contracts (answered with the Todos Medical reseller agreement)"
+    },
+    {
+      "id": "q029",
+      "type": "relationship",
+      "score": "0",
+      "note": "WRONG CONTRACT: 'filed by X' names the filing company, not a party, so the entity match found other contracts (answered with the Pacira-EKR agreement)"
+    },
+    {
+      "id": "q030",
+      "type": "relationship",
+      "score": "0",
+      "note": "WRONG CONTRACT: 'filed by X' names the filing company, not a party, so the entity match found other contracts (answered with the MacroGenics-Green Cross agreement)"
+    },
+    {
+      "id": "q033",
+      "type": "multihop",
+      "score": "0",
+      "note": "LIST INCOMPLETE: per-document reranker threshold (0) is not calibrated for legal clauses - cuad-050 (-1.08) and cuad-054 (-2.00) were checked but scored below 0; answered 'none'"
+    },
+    {
+      "id": "q034",
+      "type": "multihop",
+      "score": "0",
+      "note": "LIST INCOMPLETE: per-document reranker threshold (0) is not calibrated for legal clauses - 1 of 3 found (cuad-001); cuad-072 listed wrongly; NDAs not counted"
+    },
+    {
+      "id": "q035",
+      "type": "multihop",
+      "score": "0.5",
+      "note": "LIST PARTIAL: 2 of 4 found (cuad-075, cuad-103), missed cuad-067, cuad-114; NDA hits may be correct (REFERENCE INCOMPLETE: NDAs have no CUAD labels)"
+    },
+    {
+      "id": "q036",
+      "type": "multihop",
+      "score": "0.5",
+      "note": "LIST PARTIAL: 1 of 2 found (cuad-024), missed cuad-046; no wrong contracts"
+    },
+    {
+      "id": "q037",
+      "type": "multihop",
+      "score": "0",
+      "note": "LIST INCOMPLETE: per-document reranker threshold (0) is not calibrated for legal clauses - all 3 reference contracts checked, all scored below 0; answered 'none'"
+    },
+    {
+      "id": "q038",
+      "type": "multihop",
+      "score": "0.5",
+      "note": "PARTIAL ANSWER: governing law (New York) correct for both; expiration / End Date and the amendment relation not stated, although the system detected the period difference"
+    },
+    {
+      "id": "q039",
+      "type": "multihop",
+      "score": "0.5",
+      "note": "PARTIAL ANSWER: New York law for cuad-097 correct; cuad-113 (California) and both terms missing"
+    },
+    {
+      "id": "q040",
+      "type": "multihop",
+      "score": "0.5",
+      "note": "LIST PARTIAL: 2 of 3 found (cuad-005, cuad-033), missed cuad-057; NDA hits may be correct"
+    },
+    {
+      "id": "q041",
+      "type": "multihop",
+      "score": "0",
+      "note": "LIST INCOMPLETE: per-document reranker threshold (0) is not calibrated for legal clauses - cuad-033 scored -3.17; answered 'none'"
+    },
+    {
+      "id": "q042",
+      "type": "contradiction",
+      "score": "0",
+      "note": "FALSE ABSTENTION: the model's answer was correct but the verifier withheld it (word overlap / NLI too low) - the model answered 'No ... broader range of information' (correct)"
+    },
+    {
+      "id": "q043",
+      "type": "contradiction",
+      "score": "0",
+      "note": "FALSE ABSTENTION: the model's answer was correct but the verifier withheld it (word overlap / NLI too low) - the model said 'No' (correct) but added NOT FOUND"
+    },
+    {
+      "id": "q044",
+      "type": "contradiction",
+      "score": "0",
+      "note": "FALSE ABSTENTION: the model's answer was correct but the verifier withheld it (word overlap / NLI too low) - the model answered 'No ... define confidentiality broadly' (correct)"
+    },
+    {
+      "id": "q045",
+      "type": "contradiction",
+      "score": "0",
+      "note": "WRONG CONTRACT: answered from nli-48 (an NDA with the same template) instead of nli-555, whose agreement expires after eighteen months"
+    },
+    {
+      "id": "q047",
+      "type": "contradiction",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (residuals clause: 'free to use for any purpose the residuals'); model answered from the purpose clause"
+    },
+    {
+      "id": "q048",
+      "type": "contradiction",
+      "score": "0",
+      "note": "CLAUSE NOT RETRIEVED: the contract words it differently from the question (return or destroy on termination); model answered 'Yes' from a survival clause"
+    },
+    {
+      "id": "q053",
+      "type": "unanswerable",
+      "score": "0",
+      "note": "WRONG CONTRACT: renewal clause taken from another contract (cuad-044); this agreement has none"
+    },
+    {
+      "id": "q056",
+      "type": "multihop",
+      "score": "0.5",
+      "note": "PARTIAL ANSWER: amendment exclusivity (1 year from 1 Oct 1996) correct; original section 10.D condition and non-exclusivity afterwards missing"
+    },
+    {
+      "id": "q059",
+      "type": "contradiction",
+      "score": "0",
+      "note": "CONFLICT IGNORED: the system detected the scope difference (New York vs California) but the answer names only California"
+    },
+    {
+      "id": "q060",
+      "type": "contradiction",
+      "score": "0",
+      "note": "CONFLICT IGNORED: the system detected the period difference (2016 amendment prevails) but the answer says the 2015 terms apply"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+# Central configuration. Every experiment reads from here so results are reproducible.
+
+project:
+  name: contract-investigator
+  domain: legal intelligence / contract investigation
+
+subset:
+  cuad_contracts: 120        # contracts indexed from CUAD (of 510); 100-150 keeps experiments fast
+  pdf_share: 0.3             # share of them indexed from the PDF instead of the TXT
+  seed: 42
+  exclude_types: ["Endorsement"]   # agreements centred on one individual (data minimisation)
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  db: data/processed/metadata.sqlite
+  eval: eval
+  results: results
+
+dedup:
+  shingle_words: 4           # word shingles for MinHash
+  num_perm: 128
+  near_threshold: 0.75       # estimated Jaccard for near-duplicates (PDF vs TXT of one contract)
+  containment_threshold: 0.5 # share of one document inside another (amendment repeating the agreement)
+
+# Filled in during later phases
+chunking:
+  size_tokens: 512           # sweep: 256 / 512 / 1024
+  overlap_tokens: 64
+  split_on_clauses: true     # prefer numbered-section boundaries
+retrieval:
+  top_k: 10                  # sweep: 3 / 5 / 10 / 20
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  embedding_model: BAAI/bge-small-en-v1.5   # compare: all-MiniLM-L6-v2, BAAI/bge-base-en-v1.5
+  index: flat                # flat (exact) | hnsw (approximate)
+  reranker: cross-encoder/ms-marco-MiniLM-L-6-v2
+nli:
+  base_model: roberta-base     # deberta-v3-small diverged (NaN after the first AdamW step)
+  max_length: 384
+generation:
+  model: qwen2.5:7b          # chosen on the dev set; compare 1.5b / 3b / 7b
+  max_context_tokens: 4096
+seed: 42
+verification:
+  min_evidence_score: -2.0   # abstain if the best cross-encoder score is below this

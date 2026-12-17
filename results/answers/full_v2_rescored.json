@@ -1,0 +1,15 @@
+{
+  "tag": "full_v2",
+  "accuracy_old": 0.233,
+  "accuracy_rescored": 0.233,
+  "by_type_rescored": {
+    "exact": 0.125,
+    "semantic": 0.25,
+    "temporal": 0.25,
+    "relationship": 0.444,
+    "multihop": 0.0,
+    "contradiction": 0.2,
+    "unanswerable": 0.429
+  },
+  "changed": []
+}

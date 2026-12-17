@@ -1,0 +1,33 @@
+{
+  "tag": "lat_3b",
+  "generator": "qwen2.5:3b",
+  "n": 10,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": true,
+    "ctx": 4096
+  },
+  "accuracy": 0.2,
+  "accuracy_answerable": 0.2,
+  "abstention": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "false_abstentions": 1
+  },
+  "citation_precision": 0.875,
+  "conflict_kind_found": null,
+  "mean_support_rate": 0.85,
+  "by_type": {
+    "exact": 0.125,
+    "semantic": 0.5
+  },
+  "mean_latency_s": {
+    "retrieval_s": 9.66,
+    "conflicts_s": 0.43,
+    "generation_s": 8.84,
+    "verification_s": 0.02,
+    "total_s": 18.96
+  },
+  "wall_minutes": 3.2
+}

@@ -1,0 +1,37 @@
+{
+  "tag": "dev_3b",
+  "generator": "qwen2.5:3b",
+  "n": 38,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": true
+  },
+  "accuracy": 0.053,
+  "accuracy_answerable": 0.029,
+  "abstention": {
+    "precision": 0.045,
+    "recall": 0.25,
+    "false_abstentions": 21
+  },
+  "citation_precision": 0.839,
+  "conflict_kind_found": null,
+  "mean_support_rate": 0.427,
+  "by_type": {
+    "exact": 0.0,
+    "semantic": 0.0,
+    "temporal": 0.0,
+    "relationship": 0.25,
+    "multihop": 0.0,
+    "contradiction": 0.0,
+    "unanswerable": 0.25
+  },
+  "mean_latency_s": {
+    "retrieval_s": 0.42,
+    "conflicts_s": 0.32,
+    "generation_s": 2.75,
+    "verification_s": 0.02,
+    "total_s": 3.51
+  },
+  "wall_minutes": 2.2
+}

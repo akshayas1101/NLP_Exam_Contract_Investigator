@@ -1,0 +1,254 @@
+doc_id,source,contract_type,format,path,split
+cuad-000,cuad,Affiliate Agreement,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Affiliate Agreement/GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT.PDF,corpus
+cuad-001,cuad,Affiliate_Agreements,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.pdf,corpus
+cuad-002,cuad,Agency Agreements,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Agency Agreements/AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT.PDF,corpus
+cuad-003,cuad,Co_Branding,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Co_Branding/ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement.pdf,corpus
+cuad-004,cuad,Collaboration,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT.PDF,corpus
+cuad-005,cuad,Consulting Agreements,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.PDF,corpus
+cuad-006,cuad,Development,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Development/ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement.pdf,corpus
+cuad-007,cuad,Distributor,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Distributor/FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement.pdf,corpus
+cuad-008,cuad,Franchise,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Franchise/RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement.pdf,corpus
+cuad-009,cuad,Hosting,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Hosting/GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT.PDF,corpus
+cuad-010,cuad,IP,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/IP/PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT.PDF,corpus
+cuad-011,cuad,Joint Venture,pdf,"data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Joint Venture/VEONEER,INC_02_21_2020-EX-10.11-JOINT VENTURE AGREEMENT.PDF",corpus
+cuad-012,cuad,Joint Venture _ Filing,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Joint Venture _ Filing/RMRGROUPINC_01_22_2020-EX-99.1-JOINT FILING AGREEMENT.PDF,corpus
+cuad-013,cuad,License_Agreements,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/License_Agreements/GopageCorp_20140221_10-K_EX-10.1_8432966_EX-10.1_Content License Agreement.pdf,corpus
+cuad-014,cuad,Maintenance,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Maintenance/AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement2.pdf,corpus
+cuad-015,cuad,Manufacturing,pdf,"data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Manufacturing/Magenta Therapeutics, Inc. - Master Development and Manufacturing Agreement.PDF",corpus
+cuad-016,cuad,Marketing,pdf,"data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Marketing/MetLife, Inc. - Remarketing Agreement.PDF",corpus
+cuad-017,cuad,Non_Compete_Non_Solicit,pdf,"data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Non_Compete_Non_Solicit/VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT.PDF",corpus
+cuad-018,cuad,Outsourcing,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Outsourcing/FerroglobePlc_20150624_F-4A_EX-10.20_9154746_EX-10.20_Outsourcing Agreement.pdf,corpus
+cuad-019,cuad,Promotion,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Promotion/DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf,corpus
+cuad-020,cuad,Reseller,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/LOYALTYPOINTINC_11_16_2004-EX-10.2-RESELLER AGREEMENT.PDF,corpus
+cuad-021,cuad,Service,pdf,"data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Service/KUBIENT,INC_07_02_2020-EX-10.14-MASTER SERVICES AGREEMENT_Part2.pdf",corpus
+cuad-022,cuad,Sponsorship,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Sponsorship/PACIFICSYSTEMSCONTROLTECHNOLOGYINC_08_24_2000-EX-10.53-SPONSORSHIP AGREEMENT.PDF,corpus
+cuad-023,cuad,Strategic Alliance,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Strategic Alliance/CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement.PDF,corpus
+cuad-024,cuad,Supply,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Supply/ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement.pdf,corpus
+cuad-025,cuad,Transportation,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Transportation/MARTINMIDSTREAMPARTNERSLP_01_23_2004-EX-10.3-TRANSPORTATION SERVICES AGREEMENT.PDF,corpus
+cuad-026,cuad,Affiliate_Agreements,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Affiliate_Agreements/UsioInc_20040428_SB-2_EX-10.11_1723988_EX-10.11_Affiliate Agreement 2.pdf,corpus
+cuad-027,cuad,Agency Agreements,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Agency Agreements/BONTONSTORESINC_04_20_2018-EX-99.3-AGENCY AGREEMENT.PDF,corpus
+cuad-028,cuad,Co_Branding,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Co_Branding/EdietsComInc_20001030_10QSB_EX-10.4_2606646_EX-10.4_Co-Branding Agreement.pdf,corpus
+cuad-029,cuad,Collaboration,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_III/Collaboration/BIOCEPTINC_08_19_2013-EX-10-COLLABORATION AGREEMENT.PDF,corpus
+cuad-030,cuad,Consulting Agreements,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/SLINGERBAGINC_05_27_2020-EX-10.7-CONSULTING AGREEMENT.PDF,corpus
+cuad-031,cuad,Development,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Development/RitterPharmaceuticalsInc_20200313_S-4A_EX-10.54_12055220_EX-10.54_Development Agreement.pdf,corpus
+cuad-032,cuad,Distributor,pdf,"data/raw/cuad/CUAD_v1/full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Distributor/NETGEAR,INC_04_21_2003-EX-10.16-AMENDMENT TO THE DISTRIBUTOR AGREEMENT BETWEEN INGRAM MICRO AND NETGEAR-.pdf",corpus
+cuad-033,cuad,Franchise,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Franchise/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement1.pdf,corpus
+cuad-034,cuad,Hosting,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/Hosting/Freecook_20180605_S-1_EX-10.3_11233807_EX-10.3_Hosting Agreement.pdf,corpus
+cuad-035,cuad,IP,pdf,data/raw/cuad/CUAD_v1/full_contract_pdf/Part_I/IP/RareElementResourcesLtd_20171019_SC 13D_EX-99.4_10897534_EX-99.4_Intellectual Property Agreement.pdf,corpus
+cuad-036,cuad,Joint Venture,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/BORROWMONEYCOM,INC_06_11_2020-EX-10.1-JOINT VENTURE AGREEMENT.txt",corpus
+cuad-037,cuad,Joint Venture _ Filing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT.txt,corpus
+cuad-038,cuad,License_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ArconicRolledProductsCorp_20191217_10-12B_EX-2.7_11923804_EX-2.7_Trademark License Agreement.txt,corpus
+cuad-039,cuad,Maintenance,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/AzulSa_20170303_F-1A_EX-10.3_9943903_EX-10.3_Maintenance Agreement1.txt,corpus
+cuad-040,cuad,Manufacturing,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/Sonos, Inc. - Manufacturing Agreement .txt",corpus
+cuad-041,cuad,Marketing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/TodosMedicalLtd_20190328_20-F_EX-4.10_11587157_EX-4.10_Marketing Agreement_ Reseller Agreement.txt,corpus
+cuad-042,cuad,Non_Compete_Non_Solicit,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/WESTERN COPPER - NON-COMPETITION AGREEMENT.txt,corpus
+cuad-043,cuad,Outsourcing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT.txt,corpus
+cuad-044,cuad,Promotion,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/MIDDLEBROOKPHARMACEUTICALS,INC_03_18_2010-EX-10.1-PROMOTION AGREEMENT.txt",corpus
+cuad-045,cuad,Reseller,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/SalesforcecomInc_20171122_10-Q_EX-10.1_10961535_EX-10.1_Reseller Agreement.txt,corpus
+cuad-046,cuad,Service,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/ReynoldsConsumerProductsInc_20200121_S-1A_EX-10.22_11948918_EX-10.22_Service Agreement.txt,corpus
+cuad-047,cuad,Sponsorship,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/N2KINC_10_16_1997-EX-10.16-SPONSORSHIP AGREEMENT.txt,corpus
+cuad-048,cuad,Strategic Alliance,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ENERGOUSCORP_03_16_2017-EX-10.24-STRATEGIC ALLIANCE AGREEMENT.txt,corpus
+cuad-049,cuad,Supply,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement.txt",corpus
+cuad-050,cuad,Transportation,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ENERGYXXILTD_05_08_2015-EX-10.13-Transportation AGREEMENT.txt,corpus
+cuad-051,cuad,Affiliate_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement.txt,corpus
+cuad-052,cuad,Co_Branding,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/MphaseTechnologiesInc_20030911_10-K_EX-10.15_1560667_EX-10.15_Co-Branding Agreement.txt,corpus
+cuad-053,cuad,Collaboration,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.txt,corpus
+cuad-054,cuad,Consulting Agreements,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/KIROMICBIOPHARMA,INC_05_11_2020-EX-10.23-CONSULTING AGREEMENT.txt",corpus
+cuad-055,cuad,Development,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/PelicanDeliversInc_20200211_S-1_EX-10.3_11975895_EX-10.3_Development Agreement1.txt,corpus
+cuad-056,cuad,Distributor,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/NETGEAR,INC_04_21_2003-EX-10.16-DISTRIBUTOR AGREEMENT.txt",corpus
+cuad-057,cuad,Franchise,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/INTERNATIONALFASTFOODCORP_04_04_1997-EX-99-FRANCHISE AGREEMENT.txt,corpus
+cuad-058,cuad,Hosting,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT.txt,corpus
+cuad-059,cuad,IP,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/HERTZGLOBALHOLDINGS,INC_07_07_2016-EX-10.4-INTELLECTUAL PROPERTY AGREEMENT.txt",corpus
+cuad-060,cuad,Joint Venture,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/TRANSPHORM,INC_02_14_2020-EX-10.12(1)-JOINT VENTURE AGREEMENT.txt",corpus
+cuad-061,cuad,Joint Venture _ Filing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/IGENEBIOTECHNOLOGYINC_05_13_2003-EX-1-JOINT VENTURE AGREEMENT.txt,corpus
+cuad-062,cuad,License_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/MorganStanleyDirectLendingFund_20191119_10-12GA_EX-10.5_11898508_EX-10.5_Trademark License Agreement.txt,corpus
+cuad-063,cuad,Maintenance,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.txt",corpus
+cuad-064,cuad,Manufacturing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement.txt,corpus
+cuad-065,cuad,Marketing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/NUVEEN - REMARKETING AGREEMENT.txt,corpus
+cuad-066,cuad,Outsourcing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ASPIRITYHOLDINGSLLC_05_07_2012-EX-10.6-OUTSOURCING AGREEMENT.txt,corpus
+cuad-067,cuad,Promotion,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/WHITESMOKE,INC_11_08_2011-EX-10.26-PROMOTION AND DISTRIBUTION AGREEMENT.txt",corpus
+cuad-068,cuad,Reseller,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT.txt,corpus
+cuad-069,cuad,Service,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/NYLIACVARIABLEANNUITYSEPARATEACCOUNTIII_04_10_2020-EX-99.8.KK-SERVICE AGREEMENT.txt,corpus
+cuad-070,cuad,Sponsorship,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ArcGroupInc_20171211_8-K_EX-10.1_10976103_EX-10.1_Sponsorship Agreement.txt,corpus
+cuad-071,cuad,Strategic Alliance,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/USASYNTHETICFUELCORP_10_21_2010-EX-10.10-STRATEGIC ALLIANCE AGREEMENT.txt,corpus
+cuad-072,cuad,Supply,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT.txt",corpus
+cuad-073,cuad,Transportation,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement.txt,corpus
+cuad-074,cuad,Affiliate_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/SouthernStarEnergyInc_20051202_SB-2A_EX-9_801890_EX-9_Affiliate Agreement.txt,corpus
+cuad-075,cuad,Co_Branding,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.txt,corpus
+cuad-076,cuad,Collaboration,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/SPOKHOLDINGS,INC_06_19_2020-EX-10.1-COOPERATION AGREEMENT.txt",corpus
+cuad-077,cuad,Development,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/LegacyEducationAllianceInc_20200330_10-K_EX-10.18_12090678_EX-10.18_Development Agreement.txt,corpus
+cuad-078,cuad,Distributor,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ACCURAYINC_09_01_2010-EX-10.31-DISTRIBUTOR AGREEMENT.txt,corpus
+cuad-079,cuad,Franchise,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.txt,corpus
+cuad-080,cuad,Hosting,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/BNCMORTGAGEINC_05_17_1999-EX-10.4-LICENSING AND WEB SITE HOSTING AGREEMENT.txt,corpus
+cuad-081,cuad,IP,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/MSCIINC_02_28_2008-EX-10.10-.txt,corpus
+cuad-082,cuad,Joint Venture _ Filing,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/VIRGINGALACTICHOLDINGS,INC_04_08_2020-EX-99.1-JOINT FILING STATEMENT.txt",corpus
+cuad-083,cuad,License_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/DataCallTechnologies_20060918_SB-2A_EX-10.9_944510_EX-10.9_Content License Agreement.txt,corpus
+cuad-084,cuad,Maintenance,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/SUMMAFOURINC_06_19_1998-EX-10.3-SOFTWARE LICENSE AND MAINTENANCE AGREEMENT.txt,corpus
+cuad-085,cuad,Manufacturing,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/Antares Pharma, Inc. - Manufacturing Agreement.txt",corpus
+cuad-086,cuad,Marketing,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT.txt",corpus
+cuad-087,cuad,Outsourcing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ELANDIAINTERNATIONALINC_04_25_2007-EX-10.21-Outsourcing Agreement.txt,corpus
+cuad-088,cuad,Promotion,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/CYBERIANOUTPOSTINC_07_09_1998-EX-10.13-PROMOTION AGREEMENT.txt,corpus
+cuad-089,cuad,Reseller,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/HealthcareIntegratedTechnologiesInc_20190812_8-K_EX-10.1_11776966_EX-10.1_Reseller Agreement.txt,corpus
+cuad-090,cuad,Service,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/CUROGROUPHOLDINGSCORP_05_04_2020-EX-10.3-SERVICING AGREEMENT.txt,corpus
+cuad-091,cuad,Sponsorship,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/XLITECHNOLOGIES,INC_12_11_2015-EX-10.1-Sponsorship Agreement.txt",corpus
+cuad-092,cuad,Strategic Alliance,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/WASTE2ENERGYHOLDINGS,INC_06_03_2010-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.txt",corpus
+cuad-093,cuad,Supply,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/INTERSECTENT,INC_05_11_2020-EX-10.1-SUPPLY AGREEMENT.txt",corpus
+cuad-094,cuad,Transportation,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ATMOSENERGYCORP_11_22_2002-EX-10.17-TRANSPORTATION SERVICE AGREEMENT.txt,corpus
+cuad-095,cuad,Collaboration,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/SENMIAOTECHNOLOGYLTD_02_19_2019-EX-10.5-Collaboration Agreement.txt,corpus
+cuad-096,cuad,Development,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement.txt,corpus
+cuad-097,cuad,Distributor,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement1.txt,corpus
+cuad-098,cuad,Franchise,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.txt,corpus
+cuad-099,cuad,Hosting,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/BANGIINC_05_25_2005-EX-10-Premium Managed Hosting Agreement.txt,corpus
+cuad-100,cuad,IP,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT.txt,corpus
+cuad-101,cuad,License_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/PalmerSquareCapitalBdcInc_20200116_10-12GA_EX-10.6_11949289_EX-10.6_Trademark License Agreement.txt,corpus
+cuad-102,cuad,Maintenance,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/CardlyticsInc_20180112_S-1_EX-10.16_11002987_EX-10.16_Maintenance Agreement2.txt,corpus
+cuad-103,cuad,Manufacturing,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/Columbia Laboratories, (Bermuda) Ltd. - AMEND NO. 2 TO MANUFACTURING AND SUPPLY AGREEMENT.txt",corpus
+cuad-104,cuad,Marketing,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/PACIRA PHARMACEUTICALS, INC. - A_R STRATEGIC LICENSING, DISTRIBUTION AND MARKETING AGREEMENT .txt",corpus
+cuad-105,cuad,Outsourcing,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/OASYSMOBILE,INC_07_05_2001-EX-10.17-OUTSOURCING AGREEMENT.txt",corpus
+cuad-106,cuad,Service,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/FEDERATEDGOVERNMENTINCOMESECURITIESINC_04_28_2020-EX-99.SERV AGREE-SERVICES AGREEMENT_SECONDAMENDMENT.txt,corpus
+cuad-107,cuad,Sponsorship,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/GSVINC_05_15_1998-EX-10-SPONSORSHIP AGREEMENT.txt,corpus
+cuad-108,cuad,Strategic Alliance,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT.txt,corpus
+cuad-109,cuad,Supply,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/HEMISPHERX - Sales, Marketing, Distribution, and Supply Agreement.txt",corpus
+cuad-110,cuad,Transportation,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.txt,corpus
+cuad-111,cuad,Collaboration,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/STWRESOURCESHOLDINGCORP_08_06_2014-EX-10.1-COOPERATION AGREEMENT.txt,corpus
+cuad-112,cuad,Development,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement.txt,corpus
+cuad-113,cuad,Distributor,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/ScansourceInc_20190822_10-K_EX-10.38_11793958_EX-10.38_Distributor Agreement2.txt,corpus
+cuad-114,cuad,Hosting,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT (1).txt,corpus
+cuad-115,cuad,IP,txt,"data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/BABCOCK_WILCOXENTERPRISES,INC_08_04_2015-EX-10.17-INTELLECTUAL PROPERTY AGREEMENT between THE BABCOCK _ WILCOX COMPANY and BABCOCK _ WILCOX ENTERPRISES, INC..txt",corpus
+cuad-116,cuad,License_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/EuromediaHoldingsCorp_20070215_10SB12G_EX-10.B(01)_525118_EX-10.B(01)_Content License Agreement.txt,corpus
+cuad-117,cuad,Maintenance,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT.txt,corpus
+cuad-118,cuad,Manufacturing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ELECTRAMECCANICA VEHICLES CORP. - Manufacturing Agreement.txt,corpus
+cuad-119,cuad,Marketing,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/LECLANCHÉ S.A. - JOINT DEVELOPMENT AND MARKETING AGREEMENT.txt,corpus
+cuad-000-dup,cuad,Affiliate Agreement,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT.txt,corpus-duplicate-test
+cuad-001-dup,cuad,Affiliate_Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.txt,corpus-duplicate-test
+cuad-002-dup,cuad,Agency Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/AMERICANPHYSICIANSCAPITALINC_03_31_2003-EX-10.26-AGENCY AGREEMENT.txt,corpus-duplicate-test
+cuad-003-dup,cuad,Co_Branding,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ImpresseCorp_20000322_S-1A_EX-10.11_5199234_EX-10.11_Co-Branding Agreement.txt,corpus-duplicate-test
+cuad-004-dup,cuad,Collaboration,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/TUNIUCORP_03_06_2014-EX-10-COOPERATION AGREEMENT.txt,corpus-duplicate-test
+cuad-005-dup,cuad,Consulting Agreements,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.txt,corpus-duplicate-test
+cuad-006-dup,cuad,Development,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/ConformisInc_20191101_10-Q_EX-10.6_11861402_EX-10.6_Development Agreement.txt,corpus-duplicate-test
+cuad-007-dup,cuad,Distributor,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/FuseMedicalInc_20190321_10-K_EX-10.43_11575454_EX-10.43_Distributor Agreement.txt,corpus-duplicate-test
+cuad-008-dup,cuad,Franchise,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_II/RgcResourcesInc_20151216_8-K_EX-10.3_9372751_EX-10.3_Franchise Agreement.txt,corpus-duplicate-test
+cuad-009-dup,cuad,Hosting,txt,data/raw/cuad/CUAD_v1/full_contract_txt/Part_I/GALACTICOMMTECHNOLOGIESINC_11_07_1997-EX-10.46-WEB HOSTING AGREEMENT.txt,corpus-duplicate-test
+nli-1,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-2,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-4,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-5,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-6,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-8,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-11,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-18,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-21,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-22,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-23,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-24,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-25,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-26,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-30,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-31,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-36,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-38,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-40,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-41,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-42,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-43,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-46,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-47,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-48,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-49,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-50,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-51,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-52,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-53,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-55,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-57,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-58,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-59,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-60,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-62,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-65,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-66,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-67,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-68,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-74,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-76,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-77,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-78,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-80,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-83,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-84,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-85,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-90,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-97,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-99,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-117,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-127,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-129,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-138,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-157,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-165,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-181,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-190,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-212,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-213,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-218,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-225,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-227,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-228,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-289,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-293,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-296,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-301,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-307,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-310,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-321,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-336,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-354,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-357,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-361,contractnli,search-pdf,json,data/raw/contractnli/contract-nli/test.json,test
+nli-387,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-389,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-392,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-395,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-400,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-401,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-408,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-412,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-413,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-429,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-432,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-433,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-444,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-446,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-451,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-452,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-455,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-465,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-471,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-476,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-493,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-496,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-497,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-498,contractnli,sec-text,json,data/raw/contractnli/contract-nli/test.json,test
+nli-521,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-523,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-526,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-537,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-539,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-540,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-542,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-543,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-544,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-546,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-549,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-552,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-555,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-558,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-564,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-565,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-584,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-585,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-591,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-596,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-600,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-606,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test
+nli-611,contractnli,sec-html,json,data/raw/contractnli/contract-nli/test.json,test

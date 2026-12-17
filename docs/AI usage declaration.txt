@@ -1,0 +1,240 @@
+AI USAGE DECLARATION: CONTRACT INVESTIGATOR
+14 December 2026
+
+I developed this project with the help of an AI assistant (Claude). I set the goals, chose
+the domain and data, made the final decisions, ran every script and experiment, verified
+the evaluation data, scored the answers and tested the application. The AI assistant
+drafted most of the code and text on my instructions. This declaration lists who did
+what, the significant prompts, how the AI's output was checked, and the AI's mistakes
+that were found and corrected, as the exam requires.
+
+
+1  TOOLS USED
+-------------
+
+- Claude (Anthropic), chat assistant with code, file and document tools
+  Used for: designing the system, writing code, explaining results, drafting the report,
+  the README, the project log and this declaration.
+
+- Qwen2.5 (1.5B / 3B / 7B) via Ollama
+  Used for: part of the system itself; it generates the answers. Not used to write the
+  project.
+
+All code was run, and all results were produced, on my own laptop. The AI never ran the
+system on the real data; it saw only the outputs I pasted or uploaded.
+
+
+2  WHO DID WHAT
+---------------
+
+Direction and decisions
+  My work:  set the goal and scope, chose legal intelligence, CUAD and ContractNLI,
+            decided which proposals to accept, and planned the work to the deadline.
+  AI:       proposed options and explained their pros and cons.
+
+Data
+  My work:  ran the downloads and selection, handled the failed original CUAD source,
+            checked the subset and its data-protection measures.
+  AI:       wrote the download, selection and checksum scripts.
+
+Document processing
+  My work:  ran and inspected the processing, reported errors in the output
+            (e.g. missing training texts).
+  AI:       wrote the processing code.
+
+Retrieval (incl. BM25 from scratch)
+  My work:  ran the indexes and evaluations, checked our BM25 version against a library.
+  AI:       wrote the code and the formula explanation.
+
+NLI fine-tuning
+  My work:  trained the models on my GPU, found that DeBERTa failed with NaN losses in
+            every setting.
+  AI:       wrote the training and diagnostic scripts.
+
+Reasoning, conflicts, verification
+  My work:  tested the system with my own questions and found failures (wrong
+            single-source answers, missing amendment dates, misleading labels), then
+            asked for general fixes, not document-specific ones.
+  AI:       wrote the code and the fixes.
+
+Evaluation questions
+  My work:  checked every test reference answer against the contract text, corrected or
+            rejected candidates, froze the test set.
+  AI:       generated candidate questions from the dataset labels.
+
+Human review of 60 test answers
+  My work:  decided and entered every score and checked the cases myself.
+  AI:       explained the scoring rule, suggested scores for q033-q060, drafted the notes.
+
+Experiments
+  My work:  ran all runs on my laptop, kept the GPU free for clean timings, supplied
+            every result.
+  AI:       wrote the experiment and evaluation scripts.
+
+Application
+  My work:  used it live, asked for the simpler interface, clearer wording and the
+            answer / conflict / not-found outcomes.
+  AI:       wrote and revised app.py.
+
+Report, README, guides, project log
+  My work:  reviewed the drafts, supplied all measurements, checked the claims against
+            the results.
+  AI:       drafted the text and figures.
+
+
+3  SIGNIFICANT PROMPTS
+----------------------
+
+The project was built over many conversation turns. The prompts that shaped the system
+most are listed below. Quoted prompts are my own words; summarised ones are marked.
+
+Start (summarised)
+  Prompt:   the exam task, with the request to automate as much as possible and keep an
+            updated project log.
+  Led to:   the project plan, the phases and the project log.
+
+Data (summarised)
+  Prompt:   choose a domain and datasets that fit requirements A-G.
+  Led to:   legal domain, CUAD + ContractNLI.
+
+Evaluation set
+  Prompt:   "shouldn't i change manual: todo, to verify, auto ok etc.. doesn't it feel odd"
+  Led to:   clearer review status labels for the question review.
+
+Human review
+  Prompt:   "i don't need the script to fill, i'll do it myself"
+  Led to:   I scored all 60 answers; the AI only suggested and explained.
+
+Integrity check
+  Prompt:   "these files are not hardcode answers right?"
+  Led to:   confirmation that no answer is hard-coded in the code.
+
+Scorer
+  Prompt:   "why is 23rd and 23th happening"
+  Led to:   the date-scoring bug found and fixed (section 5).
+
+App
+  Prompt:   "make the ui simple and easy to use remove the unwanted functions"
+  Led to:   the three-tab app.
+
+Answer outcomes
+  Prompt:   "make change so that the result should be either giving answer with
+            supporting documents or saying that conflict exists because of this reason
+            and can't choose the right answer. for nothing in the documents it should
+            say not found or something"
+  Led to:   the answer / conflict / not-found outcomes (report section 13).
+
+Amendments
+  Prompt:   "why doesn't it shows both dates and explain from when its start in to
+            function. do not hardcode anything"
+  Led to:   general date finding for amendments.
+
+Explanation
+  Prompt:   "give me whole working of the project in simple words ..."
+  Led to:   the simple guide.
+
+[To complete before hand-in: add or correct any earlier prompt that is summarised here,
+using the chat history.]
+
+
+4  HOW AI OUTPUT WAS VERIFIED
+-----------------------------
+
+- Every number in the report comes from a run on my laptop. I pasted or uploaded the
+  result files; the AI did not estimate or invent results. Results still pending were
+  marked as pending until measured.
+- Test reference answers were checked by hand against the contract text before the test
+  set was frozen.
+- Answer quality was scored by me (60 answers), independently of the automatic scorer;
+  the two agree on 85 % of questions.
+- Code checks: the from-scratch BM25 was compared with the rank_bm25 library (98 %
+  agreement in the top 10); scripts were syntax-checked and the app was tested headlessly
+  before each delivery, then used by me in the browser.
+- Live testing with new questions in the app found the failures listed in section 5;
+  each fix was tested again.
+- Changes after the final test run were run again on the development set and the test
+  set under new names, and are disclosed as post-hoc changes in report section 13; the
+  original results stay the main ones.
+- No hard-coded answers: I asked for and got confirmation that no answer is written into
+  the code; fixes were made as general rules (for example, date finding), not for single
+  documents.
+
+
+5  AI ERRORS FOUND AND CORRECTED
+--------------------------------
+
+1. A drafted reference answer for a NETGEAR question was wrong.
+   Found: I checked it against the contract.
+   Fixed: corrected before the test set was frozen.
+
+2. Wrong diagnosis of the DeBERTa NaN losses (blamed on bf16 precision).
+   Found: the NaN also appeared in fp32.
+   Fixed: diagnostic script; switched to RoBERTa-base.
+
+3. Contract titles with dots ("EX-10.26") were cut as file extensions, losing 457 of 510
+   training texts.
+   Found: suspicious per-class training counts.
+   Fixed: the name handling; the classifier was retrained.
+
+4. A per-document cap dropped the per-contract check results for list questions.
+   Found: wrong list answers in Phase 5.
+   Fixed: those results are now always kept.
+
+5. The date scorer did not match ordinals like "23rd" vs "23th".
+   Found: I asked why both appeared.
+   Fixed: the date normalisation; all runs re-scored.
+
+6. The 3B model answered yes/no to every question type.
+   Found: development-set review.
+   Fixed: separate instructions per question type.
+
+7. A project-log entry written by the AI claimed answers q033-q060 were scored by the AI;
+   I scored all 60.
+   Found: my own record.
+   Fixed: stated correctly here: the AI suggested, I decided and entered every score.
+
+8. The app crashed with a SQLite thread error.
+   Found: my first live test.
+   Fixed: connection allowed across Streamlit threads.
+
+9. The AI claimed detected conflicts were not passed to the LLM.
+   Found: the AI re-read the code.
+   Fixed: corrected in the report (sections 8, 14, 16).
+
+10. The AI removed a precedence-clause hint as "not applicable".
+    Found: my verified reference showed the clause does apply (Exhibit C).
+    Fixed: change reverted and disclosed.
+
+11. An edit accidentally deleted constants and crashed the app.
+    Found: NameError in my test.
+    Fixed: restored and compared line by line with the previous version.
+
+12. Amendment dates written as "October 1,1996" were missed, and a later date was at
+    first wrongly called a footer stamp.
+    Found: I asked where 1 October 1996 was; the contract text was checked.
+    Fixed: general date pattern; all amendment dates in a document are now listed.
+
+13. The AI said a withheld answer hid a correct answer; the model had in fact said
+    "not found".
+    Found: the checking details showed "No NOT FOUND."
+    Fixed: wording fixed in the app; case described correctly.
+
+14. A check command created an empty file metadata.db.
+    Found: wrong file name.
+    Fixed: file deleted before hand-in.
+
+Two points remain open and are stated in the report: the exact number of indexed
+passages (4,307 vs 4,468 stored) and whether the q055 reference answer dates the
+territory change correctly.
+
+
+6  DECLARATION
+--------------
+
+I used an AI assistant (Claude, Anthropic) as described above; the AI drafted most of the
+code and of the written documents on my instructions. I chose the domain and data, made
+the final design decisions, ran every script and experiment, checked the test reference
+answers against the contracts, scored all test answers myself, tested the application
+with my own questions, and reviewed the results reported. No result in the report was
+produced or estimated by the AI. I understand the methods used and can explain them. The
+AI's significant errors and their corrections are listed in section 5.

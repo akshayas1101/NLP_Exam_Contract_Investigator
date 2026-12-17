@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "tag": "main_final",
+    "model": "BAAI/bge-small-en-v1.5",
+    "index": "flat",
+    "db": "default",
+    "n_queries": 59
+  },
+  "results": {
+    "bm25": {
+      "recall@1": 0.6102,
+      "hit@1": 0.678,
+      "recall@3": 0.7147,
+      "hit@3": 0.7288,
+      "recall@5": 0.7189,
+      "hit@5": 0.7458,
+      "recall@10": 0.75,
+      "hit@10": 0.7797,
+      "mrr": 0.7145,
+      "ndcg@10": 0.7146,
+      "latency_ms": 2.4,
+      "by_type": {
+        "exact": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "recall@5": 1.0,
+          "mrr": 0.938
+        },
+        "temporal": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "relationship": {
+          "recall@5": 0.556,
+          "mrr": 0.514
+        },
+        "multihop": {
+          "recall@5": 0.442,
+          "mrr": 0.496
+        },
+        "contradiction": {
+          "recall@5": 0.3,
+          "mrr": 0.307
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "dense": {
+      "recall@1": 0.6667,
+      "hit@1": 0.7458,
+      "recall@3": 0.726,
+      "hit@3": 0.7458,
+      "recall@5": 0.7514,
+      "hit@5": 0.7797,
+      "recall@10": 0.7924,
+      "hit@10": 0.8136,
+      "mrr": 0.7622,
+      "ndcg@10": 0.7562,
+      "latency_ms": 165.5,
+      "by_type": {
+        "exact": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "temporal": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "relationship": {
+          "recall@5": 0.778,
+          "mrr": 0.702
+        },
+        "multihop": {
+          "recall@5": 0.433,
+          "mrr": 0.553
+        },
+        "contradiction": {
+          "recall@5": 0.3,
+          "mrr": 0.313
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "graph": {
+      "recall@1": 0.5565,
+      "hit@1": 0.6271,
+      "recall@3": 0.7133,
+      "hit@3": 0.7458,
+      "recall@5": 0.7669,
+      "hit@5": 0.7966,
+      "recall@10": 0.7768,
+      "hit@10": 0.8136,
+      "mrr": 0.6944,
+      "ndcg@10": 0.7103,
+      "latency_ms": 1.0,
+      "by_type": {
+        "exact": {
+          "recall@5": 0.875,
+          "mrr": 0.875
+        },
+        "semantic": {
+          "recall@5": 0.875,
+          "mrr": 0.812
+        },
+        "temporal": {
+          "recall@5": 0.875,
+          "mrr": 0.875
+        },
+        "relationship": {
+          "recall@5": 0.111,
+          "mrr": 0.111
+        },
+        "multihop": {
+          "recall@5": 0.725,
+          "mrr": 0.588
+        },
+        "contradiction": {
+          "recall@5": 1.0,
+          "mrr": 0.758
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "hybrid": {
+      "recall@1": 0.6412,
+      "hit@1": 0.7119,
+      "recall@3": 0.7627,
+      "hit@3": 0.7966,
+      "recall@5": 0.8799,
+      "hit@5": 0.8983,
+      "recall@10": 0.9068,
+      "hit@10": 0.9153,
+      "mrr": 0.7838,
+      "ndcg@10": 0.8101,
+      "latency_ms": 11.7,
+      "by_type": {
+        "exact": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "recall@5": 1.0,
+          "mrr": 0.938
+        },
+        "temporal": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "relationship": {
+          "recall@5": 0.889,
+          "mrr": 0.722
+        },
+        "multihop": {
+          "recall@5": 0.792,
+          "mrr": 0.582
+        },
+        "contradiction": {
+          "recall@5": 0.6,
+          "mrr": 0.443
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "auto": {
+      "recall@1": 0.6582,
+      "hit@1": 0.7288,
+      "recall@3": 0.839,
+      "hit@3": 0.8644,
+      "recall@5": 0.8969,
+      "hit@5": 0.9322,
+      "recall@10": 0.9294,
+      "hit@10": 0.9661,
+      "mrr": 0.8164,
+      "ndcg@10": 0.8381,
+      "latency_ms": 14.3,
+      "by_type": {
+        "exact": {
+          "recall@5": 1.0,
+          "mrr": 0.938
+        },
+        "semantic": {
+          "recall@5": 1.0,
+          "mrr": 0.938
+        },
+        "temporal": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "relationship": {
+          "recall@5": 0.667,
+          "mrr": 0.637
+        },
+        "multihop": {
+          "recall@5": 0.692,
+          "mrr": 0.585
+        },
+        "contradiction": {
+          "recall@5": 1.0,
+          "mrr": 0.758
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "auto+rerank": {
+      "recall@1": 0.6836,
+      "hit@1": 0.7627,
+      "recall@3": 0.9025,
+      "hit@3": 0.9492,
+      "recall@5": 0.9138,
+      "hit@5": 0.9492,
+      "recall@10": 0.952,
+      "hit@10": 0.9831,
+      "mrr": 0.8524,
+      "ndcg@10": 0.8684,
+      "latency_ms": 206.2,
+      "by_type": {
+        "exact": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "recall@5": 1.0,
+          "mrr": 0.938
+        },
+        "temporal": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "relationship": {
+          "recall@5": 0.889,
+          "mrr": 0.704
+        },
+        "multihop": {
+          "recall@5": 0.592,
+          "mrr": 0.662
+        },
+        "contradiction": {
+          "recall@5": 1.0,
+          "mrr": 0.783
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    }
+  }
+}

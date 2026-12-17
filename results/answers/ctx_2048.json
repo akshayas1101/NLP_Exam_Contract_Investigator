@@ -1,0 +1,38 @@
+{
+  "tag": "ctx_2048",
+  "generator": "qwen2.5:7b",
+  "n": 60,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": true,
+    "ctx": 2048
+  },
+  "accuracy": 0.433,
+  "accuracy_answerable": 0.396,
+  "abstention": {
+    "precision": 0.238,
+    "recall": 0.714,
+    "false_abstentions": 16
+  },
+  "citation_precision": 0.742,
+  "conflict_kind_found": "3/3",
+  "mean_support_rate": 0.803,
+  "by_type": {
+    "exact": 0.625,
+    "semantic": 0.375,
+    "temporal": 0.5,
+    "relationship": 0.556,
+    "multihop": 0.2,
+    "contradiction": 0.2,
+    "unanswerable": 0.714
+  },
+  "mean_latency_s": {
+    "retrieval_s": 14.51,
+    "conflicts_s": 0.42,
+    "generation_s": 14.88,
+    "verification_s": 0.05,
+    "total_s": 29.85
+  },
+  "wall_minutes": 29.8
+}

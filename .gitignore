@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# fine-tuned model: too large for GitHub; rebuild with nlu/train_nli.py
+models/
+
+# data: keep the raw data used and the main database; skip rebuildable indexes and copies
+data/raw/cuad/.cache/
+# unpacked copy of data/raw/contract-nli.zip
+data/raw/contractnli/
+# test uploads from the app
+data/uploads/
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/metadata.sqlite
+!data/processed/subset.csv
+!data/processed/cuad_labels_subset.csv
+
+# local settings and secrets
+.streamlit/secrets.toml
+.env

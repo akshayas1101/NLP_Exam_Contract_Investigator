@@ -1,0 +1,37 @@
+{
+  "tag": "no_verify",
+  "generator": "qwen2.5:3b",
+  "n": 60,
+  "settings": {
+    "verify": false,
+    "multistep": true,
+    "conflicts": true
+  },
+  "accuracy": 0.283,
+  "accuracy_answerable": 0.264,
+  "abstention": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "false_abstentions": 0
+  },
+  "citation_precision": 0.708,
+  "conflict_kind_found": "3/3",
+  "mean_support_rate": null,
+  "by_type": {
+    "exact": 0.25,
+    "semantic": 0.25,
+    "temporal": 0.25,
+    "relationship": 0.556,
+    "multihop": 0.0,
+    "contradiction": 0.3,
+    "unanswerable": 0.429
+  },
+  "mean_latency_s": {
+    "retrieval_s": 0.24,
+    "conflicts_s": 0.32,
+    "generation_s": 2.86,
+    "verification_s": 0.0,
+    "total_s": 3.42
+  },
+  "wall_minutes": 3.4
+}

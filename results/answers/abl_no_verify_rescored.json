@@ -1,0 +1,15 @@
+{
+  "tag": "abl_no_verify",
+  "accuracy_old": 0.5,
+  "accuracy_rescored": 0.5,
+  "by_type_rescored": {
+    "exact": 0.625,
+    "semantic": 0.375,
+    "temporal": 0.625,
+    "relationship": 0.556,
+    "multihop": 0.2,
+    "contradiction": 0.4,
+    "unanswerable": 0.857
+  },
+  "changed": []
+}

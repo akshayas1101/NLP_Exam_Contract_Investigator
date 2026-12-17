@@ -1,0 +1,38 @@
+{
+  "tag": "abl_no_conflicts",
+  "generator": "qwen2.5:7b",
+  "n": 60,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": false,
+    "ctx": 4096
+  },
+  "accuracy": 0.417,
+  "accuracy_answerable": 0.358,
+  "abstention": {
+    "precision": 0.286,
+    "recall": 0.857,
+    "false_abstentions": 15
+  },
+  "citation_precision": 0.748,
+  "conflict_kind_found": "0/3",
+  "mean_support_rate": 0.81,
+  "by_type": {
+    "exact": 0.5,
+    "semantic": 0.375,
+    "temporal": 0.625,
+    "relationship": 0.556,
+    "multihop": 0.1,
+    "contradiction": 0.1,
+    "unanswerable": 0.857
+  },
+  "mean_latency_s": {
+    "retrieval_s": 14.12,
+    "conflicts_s": 0.0,
+    "generation_s": 14.47,
+    "verification_s": 0.04,
+    "total_s": 28.64
+  },
+  "wall_minutes": 28.6
+}

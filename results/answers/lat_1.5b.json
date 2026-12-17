@@ -1,0 +1,33 @@
+{
+  "tag": "lat_1.5b",
+  "generator": "qwen2.5:1.5b",
+  "n": 10,
+  "settings": {
+    "verify": true,
+    "multistep": true,
+    "conflicts": true,
+    "ctx": 4096
+  },
+  "accuracy": 0.5,
+  "accuracy_answerable": 0.5,
+  "abstention": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "false_abstentions": 3
+  },
+  "citation_precision": 0.625,
+  "conflict_kind_found": null,
+  "mean_support_rate": 0.625,
+  "by_type": {
+    "exact": 0.625,
+    "semantic": 0.0
+  },
+  "mean_latency_s": {
+    "retrieval_s": 8.6,
+    "conflicts_s": 0.47,
+    "generation_s": 8.1,
+    "verification_s": 0.06,
+    "total_s": 17.22
+  },
+  "wall_minutes": 2.9
+}

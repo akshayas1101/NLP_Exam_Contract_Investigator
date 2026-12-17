@@ -1,0 +1,15 @@
+{
+  "tag": "dev_7b_fix6",
+  "accuracy_old": 0.395,
+  "accuracy_rescored": 0.395,
+  "by_type_rescored": {
+    "exact": 0.167,
+    "semantic": 0.167,
+    "temporal": 0.167,
+    "relationship": 0.75,
+    "multihop": 0.2,
+    "contradiction": 0.714,
+    "unanswerable": 0.75
+  },
+  "changed": []
+}

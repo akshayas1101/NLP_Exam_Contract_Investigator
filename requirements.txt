@@ -1,0 +1,30 @@
+# Install PyTorch FIRST, separately (RTX 5050 = Blackwell sm_120 needs a CUDA 12.8+ build):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# Then: pip install -r requirements.txt
+# Before submission, freeze exact versions: pip freeze > requirements.lock.txt
+
+# data acquisition / parsing
+requests>=2.31
+pyyaml>=6.0
+pandas>=2.0
+numpy>=1.26
+beautifulsoup4>=4.12
+lxml>=5.0
+pymupdf>=1.24
+tqdm>=4.66
+
+# NLP / ML
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
+sentence-transformers>=3.0
+scikit-learn>=1.4
+spacy>=3.7
+faiss-cpu>=1.8
+rank-bm25>=0.2.2        # only as a correctness check for our from-scratch BM25
+datasketch>=1.6         # MinHash near-duplicate detection
+networkx>=3.2
+
+# LLM + UI
+ollama>=0.3
+streamlit>=1.36

@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "tag": "emb_bge_base",
+    "model": "BAAI/bge-base-en-v1.5",
+    "index": "flat",
+    "db": "default",
+    "n_queries": 59
+  },
+  "results": {
+    "dense": {
+      "recall@1": 0.6497,
+      "hit@1": 0.7288,
+      "recall@3": 0.7698,
+      "hit@3": 0.7966,
+      "recall@5": 0.7754,
+      "hit@5": 0.8136,
+      "recall@10": 0.798,
+      "hit@10": 0.8475,
+      "mrr": 0.7678,
+      "ndcg@10": 0.7648,
+      "latency_ms": 627.8,
+      "by_type": {
+        "exact": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "recall@5": 1.0,
+          "mrr": 0.938
+        },
+        "temporal": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "relationship": {
+          "recall@5": 0.778,
+          "mrr": 0.73
+        },
+        "multihop": {
+          "recall@5": 0.575,
+          "mrr": 0.623
+        },
+        "contradiction": {
+          "recall@5": 0.3,
+          "mrr": 0.3
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    "auto+rerank": {
+      "recall@1": 0.7006,
+      "hit@1": 0.7797,
+      "recall@3": 0.9025,
+      "hit@3": 0.9492,
+      "recall@5": 0.9138,
+      "hit@5": 0.9492,
+      "recall@10": 0.952,
+      "hit@10": 0.9831,
+      "mrr": 0.8622,
+      "ndcg@10": 0.8747,
+      "latency_ms": 301.5,
+      "by_type": {
+        "exact": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "semantic": {
+          "recall@5": 1.0,
+          "mrr": 0.938
+        },
+        "temporal": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        },
+        "relationship": {
+          "recall@5": 0.889,
+          "mrr": 0.768
+        },
+        "multihop": {
+          "recall@5": 0.592,
+          "mrr": 0.662
+        },
+        "contradiction": {
+          "recall@5": 1.0,
+          "mrr": 0.783
+        },
+        "unanswerable": {
+          "recall@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    }
+  }
+}

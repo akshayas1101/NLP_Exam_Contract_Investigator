@@ -1,0 +1,15 @@
+{
+  "tag": "llm_3b",
+  "accuracy_old": 0.333,
+  "accuracy_rescored": 0.333,
+  "by_type_rescored": {
+    "exact": 0.125,
+    "semantic": 0.125,
+    "temporal": 0.5,
+    "relationship": 0.556,
+    "multihop": 0.2,
+    "contradiction": 0.5,
+    "unanswerable": 0.286
+  },
+  "changed": []
+}

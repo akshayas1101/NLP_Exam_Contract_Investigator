@@ -1,0 +1,289 @@
+{
+  "generated": "2026-12-13T23:01:34",
+  "documents": {
+    "contractnli/json": 123,
+    "cuad/pdf": 36,
+    "cuad/txt": 94
+  },
+  "chunks": {
+    "total": 4468,
+    "avg_tokens": 396.9,
+    "max_tokens": 511
+  },
+  "redactions": 334,
+  "entities": {
+    "DATE": 6742,
+    "GPE": 3370,
+    "LAW": 4285,
+    "MONEY": 690,
+    "ORG": 24178,
+    "PARTY": 708,
+    "PERCENT": 681
+  },
+  "relations": {
+    "AMENDS": 1,
+    "APPOINTS": 7,
+    "ASSIGNS_TO": 15,
+    "DEFINED_AS": 374,
+    "DISTRIBUTES_FOR": 2,
+    "EFFECTIVE_ON": 144,
+    "GOVERNED_BY": 173,
+    "GRANTS": 31,
+    "INDEMNIFIES": 31,
+    "LICENSES": 3,
+    "OVERLAPS_WITH": 9,
+    "PARTY": 708,
+    "PAYS": 36,
+    "PROVIDES_TO": 70,
+    "PURCHASES_FROM": 7,
+    "SAME_CONTRACT_AS": 14,
+    "SELLS_TO": 3,
+    "SUPPLIES": 5
+  },
+  "duplicate_pairs": {
+    "exact": 7,
+    "near_duplicate": 7,
+    "overlaps": 10
+  },
+  "dedup_eval": {
+    "planted_pairs": 10,
+    "found_pairs": 14,
+    "true_positives": 10,
+    "recall": 1.0,
+    "precision": 0.714,
+    "planted_pair_jaccard": [
+      0.9453,
+      0.9922,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "other_pairs": [
+      {
+        "a": "cuad-014",
+        "b": "cuad-039",
+        "jaccard": 0.0469,
+        "containment_a_in_b": 0.5225,
+        "containment_b_in_a": 0.049,
+        "kind": "overlaps"
+      },
+      {
+        "a": "cuad-032",
+        "b": "cuad-056",
+        "jaccard": 0.0938,
+        "containment_a_in_b": 0.6357,
+        "containment_b_in_a": 0.0991,
+        "kind": "overlaps"
+      },
+      {
+        "a": "cuad-033",
+        "b": "cuad-079",
+        "jaccard": 0.0234,
+        "containment_a_in_b": 0.0239,
+        "containment_b_in_a": 0.5459,
+        "kind": "overlaps"
+      },
+      {
+        "a": "cuad-045",
+        "b": "cuad-064",
+        "jaccard": 0.0078,
+        "containment_a_in_b": 0.5148,
+        "containment_b_in_a": 0.0079,
+        "kind": "overlaps"
+      },
+      {
+        "a": "cuad-045",
+        "b": "cuad-075",
+        "jaccard": 0.0156,
+        "containment_a_in_b": 0.503,
+        "containment_b_in_a": 0.0159,
+        "kind": "overlaps"
+      },
+      {
+        "a": "nli-48",
+        "b": "nli-310",
+        "jaccard": 0.4219,
+        "containment_a_in_b": 0.5648,
+        "containment_b_in_a": 0.6251,
+        "kind": "overlaps"
+      },
+      {
+        "a": "nli-49",
+        "b": "nli-53",
+        "jaccard": 0.8984,
+        "containment_a_in_b": 0.9495,
+        "containment_b_in_a": 0.9435,
+        "kind": "near_duplicate"
+      },
+      {
+        "a": "nli-52",
+        "b": "nli-97",
+        "jaccard": 1.0,
+        "containment_a_in_b": 1.0,
+        "containment_b_in_a": 1.0,
+        "kind": "exact"
+      },
+      {
+        "a": "nli-117",
+        "b": "nli-321",
+        "jaccard": 0.5312,
+        "containment_a_in_b": 0.7594,
+        "containment_b_in_a": 0.6388,
+        "kind": "overlaps"
+      },
+      {
+        "a": "nli-395",
+        "b": "nli-444",
+        "jaccard": 0.9922,
+        "containment_a_in_b": 0.998,
+        "containment_b_in_a": 0.9941,
+        "kind": "near_duplicate"
+      },
+      {
+        "a": "nli-400",
+        "b": "nli-523",
+        "jaccard": 0.3672,
+        "containment_a_in_b": 0.5714,
+        "containment_b_in_a": 0.5067,
+        "kind": "overlaps"
+      },
+      {
+        "a": "nli-413",
+        "b": "nli-429",
+        "jaccard": 0.3125,
+        "containment_a_in_b": 0.564,
+        "containment_b_in_a": 0.412,
+        "kind": "overlaps"
+      },
+      {
+        "a": "nli-537",
+        "b": "nli-539",
+        "jaccard": 0.9922,
+        "containment_a_in_b": 0.9959,
+        "containment_b_in_a": 0.9962,
+        "kind": "near_duplicate"
+      },
+      {
+        "a": "nli-540",
+        "b": "nli-558",
+        "jaccard": 0.3828,
+        "containment_a_in_b": 0.5734,
+        "containment_b_in_a": 0.5352,
+        "kind": "overlaps"
+      }
+    ]
+  },
+  "extraction_eval_vs_cuad": {
+    "party_recall": 0.728,
+    "party_precision": 0.506,
+    "gold_parties": 305,
+    "extracted_parties": 352,
+    "governing_law_accuracy": 0.792,
+    "governing_law_docs": 101,
+    "governing_law_errors": [
+      {
+        "doc_id": "cuad-007",
+        "gold": "Ohio",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-035",
+        "gold": "New York",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-064",
+        "gold": "Delaware",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-019",
+        "gold": "[* * *]",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-046",
+        "gold": "Illinois",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-062",
+        "gold": "New York",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-074",
+        "gold": "Germany",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-026",
+        "gold": "Virginia, Texas",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-090",
+        "gold": "New York",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-066",
+        "gold": "Minnesota",
+        "extracted": "Contractor"
+      },
+      {
+        "doc_id": "cuad-043",
+        "gold": "Israel",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-095",
+        "gold": "China",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-067",
+        "gold": "England",
+        "extracted": null
+      },
+      {
+        "doc_id": "cuad-071",
+        "gold": "New York",
+        "extracted": "Global Energy and GEC"
+      },
+      {
+        "doc_id": "cuad-092",
+        "gold": "England",
+        "extracted": null
+      }
+    ]
+  },
+  "classifier": {
+    "tfidf_lr": {
+      "accuracy": 0.8025,
+      "macro_f1": 0.5878
+    },
+    "keyword_rule": {
+      "accuracy": 0.8272,
+      "macro_f1": 0.7298
+    },
+    "majority": {
+      "accuracy": 0.5062,
+      "macro_f1": 0.0269
+    },
+    "train_docs": 465,
+    "test_docs": 243,
+    "classes": 25
+  },
+  "chunking": {
+    "size_tokens": 512,
+    "overlap_tokens": 64,
+    "split_on_clauses": true
+  },
+  "build_seconds": 122.1
+}

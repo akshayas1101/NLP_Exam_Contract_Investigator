@@ -1,0 +1,15 @@
+{
+  "tag": "dev_3b",
+  "accuracy_old": 0.053,
+  "accuracy_rescored": 0.053,
+  "by_type_rescored": {
+    "exact": 0.0,
+    "semantic": 0.0,
+    "temporal": 0.0,
+    "relationship": 0.25,
+    "multihop": 0.0,
+    "contradiction": 0.0,
+    "unanswerable": 0.25
+  },
+  "changed": []
+}
